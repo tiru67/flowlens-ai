@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "compounds": [
+        {
+            "name": "Run Frontend + Backend",
+            "configurations": [
+                "Debug Express Backend",
+                "Debug Frontend (Vite)"
+            ]
+        }
+    ],
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug Express Backend",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/server/index.js",
+            "runtimeExecutable": "node",
+            "env": {
+                "NODE_ENV": "development"
+            },
+            "restart": true,
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "pwa-chrome",
+            "request": "launch",
+            "name": "Debug Frontend (Vite)",
+            "url": "http://localhost:3000",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
