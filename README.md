@@ -36,3 +36,4 @@ This is a local/Codespaces-ready MVP to prototype the **AI → diagram** workflo
 ## Security notes
 - Do not ship your real AI keys in frontend. Proxy through the backend.
 - Sanitize/validate returned syntax before rendering, especially for XML/HTML based engines.
+# flowlens-ai
